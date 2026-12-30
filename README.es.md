@@ -8,7 +8,7 @@ La pizarra táctica gratuita para entrenadores de baloncesto.<br>Jugadas animada
 
 **[⬇ Descargar para Windows](https://github.com/FabioCorsi/LavagnaBasket/releases/latest)**
 
-<sub>Windows 10 y 11 · Versión para Mac en camino · Italiano, inglés y español</sub>
+<sub>Windows 10 y 11 · Sin instalación · Versión para Mac en camino · Italiano, inglés y español</sub>
 
 <a href="README.md">Italiano</a> · <a href="README.en.md">English</a> · <b>Español</b>
 
@@ -18,6 +18,7 @@ La pizarra táctica gratuita para entrenadores de baloncesto.<br>Jugadas animada
 
 ## Por qué usarla
 
+- **No se instala.** Extrae el ZIP, abre el programa y listo.
 - **Funciona sin internet.** Jugadas, entrenamientos y plantilla se quedan en tu ordenador.
 - **Sin cuenta, sin suscripción, sin publicidad.**
 - **Ya trae contenido:** 6 jugadas y 8 ejercicios clásicos, dedicados a grandes entrenadores como Wooden, Carril, Scariolo y Peterson.
@@ -99,10 +100,12 @@ La pizarra táctica gratuita para entrenadores de baloncesto.<br>Jugadas animada
 
 </details>
 
-## Instalación
+## Cómo se inicia
+
+**No hace falta instalar nada** ni tener permisos de administrador.
 
 1. Descarga el ZIP de Windows desde la [página de versiones](https://github.com/FabioCorsi/LavagnaBasket/releases/latest).
-2. Extráelo donde quieras, por ejemplo en Documentos.
+2. Extráelo donde quieras, por ejemplo en Documentos. No abras el programa directamente desde el ZIP.
 3. Abre **Lavagna Basket.exe**. En la primera pantalla puedes elegir español.
 
 ### Si Windows bloquea el primer inicio

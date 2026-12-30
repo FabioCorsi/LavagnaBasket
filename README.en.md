@@ -8,7 +8,7 @@ The free tactical board for basketball coaches.<br>Animated plays, drills, pract
 
 **[⬇ Download for Windows](https://github.com/FabioCorsi/LavagnaBasket/releases/latest)**
 
-<sub>Windows 10 and 11 · Mac version coming · Italian, English and Spanish</sub>
+<sub>Windows 10 and 11 · No installation · Mac version coming · Italian, English and Spanish</sub>
 
 <a href="README.md">Italiano</a> · <b>English</b> · <a href="README.es.md">Español</a>
 
@@ -18,6 +18,7 @@ The free tactical board for basketball coaches.<br>Animated plays, drills, pract
 
 ## Why use it
 
+- **Nothing to install.** Extract the ZIP, open the program and you are ready.
 - **Works offline.** Plays, practices and roster stay on your computer.
 - **No account, no subscription, no ads.**
 - **Comes with content:** 6 classic plays and 8 drills, dedicated to great coaches such as Wooden, Carril, Scariolo and Peterson.
@@ -99,10 +100,12 @@ The free tactical board for basketball coaches.<br>Animated plays, drills, pract
 
 </details>
 
-## Install
+## Getting started
+
+**No installation needed**, and no administrator rights.
 
 1. Download the Windows ZIP from the [releases page](https://github.com/FabioCorsi/LavagnaBasket/releases/latest).
-2. Extract it wherever you like, for example in Documents.
+2. Extract it wherever you like, for example in Documents. Do not open the program straight from the ZIP.
 3. Open **Lavagna Basket.exe**. You can choose English on the first screen.
 
 ### If Windows blocks the first start

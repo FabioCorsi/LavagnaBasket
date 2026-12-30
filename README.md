@@ -8,7 +8,7 @@ La lavagna tattica gratuita per chi allena a basket.<br>Schemi animati, esercizi
 
 **[⬇ Scarica per Windows](https://github.com/FabioCorsi/LavagnaBasket/releases/latest)**
 
-<sub>Windows 10 e 11 · Versione Mac in arrivo · Italiano, inglese e spagnolo</sub>
+<sub>Windows 10 e 11 · Senza installazione · Versione Mac in arrivo · Italiano, inglese e spagnolo</sub>
 
 <b>Italiano</b> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a>
 
@@ -18,6 +18,7 @@ La lavagna tattica gratuita per chi allena a basket.<br>Schemi animati, esercizi
 
 ## Perché usarla
 
+- **Non si installa.** Estrai lo ZIP, apri il programma e sei pronto.
 - **Funziona senza internet.** Schemi, allenamenti e rosa restano sul tuo computer.
 - **Niente account, niente abbonamento, niente pubblicità.**
 - **Parte già piena:** 6 schemi e 8 esercizi classici, dedicati a grandi allenatori come Wooden, Carril, Scariolo e Peterson.
@@ -99,10 +100,12 @@ La lavagna tattica gratuita per chi allena a basket.<br>Schemi animati, esercizi
 
 </details>
 
-## Installazione
+## Come si avvia
+
+**Non serve nessuna installazione** e non servono permessi di amministratore.
 
 1. Scarica lo ZIP Windows dalla [pagina delle versioni](https://github.com/FabioCorsi/LavagnaBasket/releases/latest).
-2. Estrailo dove vuoi, per esempio in Documenti.
+2. Estrailo dove vuoi, per esempio in Documenti. Non aprire il programma direttamente dallo ZIP.
 3. Apri **Lavagna Basket.exe**.
 
 ### Se Windows blocca il primo avvio
