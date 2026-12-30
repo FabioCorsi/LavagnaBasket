@@ -4,7 +4,7 @@
 
 # Lavagna Basket
 
-La lavagna tattica gratuita per chi allena a basket.<br>Schemi animati, esercizi, allenamenti, periodizzazione e rosa in un solo programma per Windows.
+Il tool all-in-one per allenatori di basket di ogni livello e categoria.<br>Schemi animati, esercizi, allenamenti, periodizzazione e rosa in un solo programma per Windows.
 
 **[⬇ Scarica per Windows](https://github.com/FabioCorsi/LavagnaBasket/releases/latest)**
 
